@@ -1,0 +1,1169 @@
+[
+  {
+    "id": 1,
+    "name": "UltraClean Dish Liquid",
+    "brand": "Conventional Brand",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Standard dish soap in plastic bottle. Cuts grease effectively.",
+    "eco_score": 3.2,
+    "eco_signals": [
+      "Plastic packaging",
+      "Phosphates"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "DishMatix Ultra",
+    "brand": "HomePro",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Heavy duty dishwashing liquid with lemon scent.",
+    "eco_score": 2.8,
+    "eco_signals": [
+      "Plastic bottle",
+      "Synthetic fragrance"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "EcoSud Refillable Dish Soap",
+    "brand": "GreenClean",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Plant-based dish soap in aluminum refillable bottle.",
+    "eco_score": 8.5,
+    "eco_signals": [
+      "Refillable",
+      "Plant-based",
+      "Plastic-free"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "EcoSud Refillable Dish Soap (Lemon)",
+    "brand": "GreenClean",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Plant-based dish soap in aluminum refillable bottle. Now in Lemon scent.",
+    "eco_score": 8.5,
+    "eco_signals": [
+      "Refillable",
+      "Plant-based",
+      "Plastic-free"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "EcoSud Refillable Dish Soap (Fresh Rain)",
+    "brand": "GreenClean",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Plant-based dish soap in aluminum refillable bottle. Now in Fresh Rain scent.",
+    "eco_score": 8.5,
+    "eco_signals": [
+      "Refillable",
+      "Plant-based",
+      "Plastic-free"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "DishBlock Solid Soap",
+    "brand": "EarthScrub",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Solid dish soap block. Zero waste and plastic free.",
+    "eco_score": 9.8,
+    "eco_signals": [
+      "Zero waste",
+      "Plastic-free",
+      "Concentrated"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "DishBlock Solid Soap (Eucalyptus)",
+    "brand": "EarthScrub",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Solid dish soap block. Zero waste and plastic free. Now in Eucalyptus scent.",
+    "eco_score": 9.8,
+    "eco_signals": [
+      "Zero waste",
+      "Plastic-free",
+      "Concentrated"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "DishBlock Solid Soap (Unscented)",
+    "brand": "EarthScrub",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Solid dish soap block. Zero waste and plastic free. Now in Unscented scent.",
+    "eco_score": 9.8,
+    "eco_signals": [
+      "Zero waste",
+      "Plastic-free",
+      "Concentrated"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Dissolve-It Dish Tablets",
+    "brand": "PureTablet",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Concentrated dish soap tablets. Just add water.",
+    "eco_score": 9.5,
+    "eco_signals": [
+      "Waterless",
+      "Compostable packaging",
+      "Reduced carbon footprint"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "NatureWash Liquid",
+    "brand": "NatureWash",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Biodegradable dish soap in recycled plastic.",
+    "eco_score": 6.5,
+    "eco_signals": [
+      "Recycled plastic",
+      "Biodegradable"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "NatureWash Liquid (Unscented)",
+    "brand": "NatureWash",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Biodegradable dish soap in recycled plastic. Now in Unscented scent.",
+    "eco_score": 6.5,
+    "eco_signals": [
+      "Recycled plastic",
+      "Biodegradable"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "NatureWash Liquid (Unscented)",
+    "brand": "NatureWash",
+    "category": "Cleaning",
+    "subcategory": "Dish Soap",
+    "description": "Biodegradable dish soap in recycled plastic. Now in Unscented scent.",
+    "eco_score": 6.5,
+    "eco_signals": [
+      "Recycled plastic",
+      "Biodegradable"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "BrightWhite Liquid Detergent",
+    "brand": "CleanCo",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Standard liquid detergent for bright whites.",
+    "eco_score": 3.0,
+    "eco_signals": [
+      "Plastic jug",
+      "Optical brighteners"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "BrightWhite Liquid Detergent (Lemon)",
+    "brand": "CleanCo",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Standard liquid detergent for bright whites. Now in Lemon scent.",
+    "eco_score": 3.0,
+    "eco_signals": [
+      "Plastic jug",
+      "Optical brighteners"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "StainBlaster Pods",
+    "brand": "QuickWash",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Single-use liquid detergent pods.",
+    "eco_score": 2.5,
+    "eco_signals": [
+      "Microplastics",
+      "Plastic box"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "EcoStrips Laundry Sheets",
+    "brand": "TruEarth",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Dehydrated laundry detergent strips in cardboard box.",
+    "eco_score": 9.6,
+    "eco_signals": [
+      "Plastic-free",
+      "Lightweight",
+      "Biodegradable"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Soap Nuts Natural",
+    "brand": "RawNature",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Organic soap nuts for natural laundry washing.",
+    "eco_score": 9.9,
+    "eco_signals": [
+      "100% Natural",
+      "Compostable",
+      "Raw material"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Soap Nuts Natural (Lemon)",
+    "brand": "RawNature",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Organic soap nuts for natural laundry washing. Now in Lemon scent.",
+    "eco_score": 9.9,
+    "eco_signals": [
+      "100% Natural",
+      "Compostable",
+      "Raw material"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Soap Nuts Natural (Lemon)",
+    "brand": "RawNature",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Organic soap nuts for natural laundry washing. Now in Lemon scent.",
+    "eco_score": 9.9,
+    "eco_signals": [
+      "100% Natural",
+      "Compostable",
+      "Raw material"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "GentleCycle Plant Liquid",
+    "brand": "BotanicalWash",
+    "category": "Cleaning",
+    "subcategory": "Laundry Detergent",
+    "description": "Plant-based liquid detergent in sugar cane bottle.",
+    "eco_score": 7.8,
+    "eco_signals": [
+      "Bioplastic",
+      "Plant-based"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "ChemGuard Multi-Surface",
+    "brand": "IndustrialHome",
+    "category": "Cleaning",
+    "subcategory": "Surface Cleaner",
+    "description": "Powerful chemical cleaner for all surfaces.",
+    "eco_score": 2.0,
+    "eco_signals": [
+      "Harsh chemicals",
+      "Toxic fumes"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "BleachSpray Max",
+    "brand": "Cloromax",
+    "category": "Cleaning",
+    "subcategory": "Surface Cleaner",
+    "description": "Chlorine bleach spray for disinfection.",
+    "eco_score": 1.8,
+    "eco_signals": [
+      "Chlorine",
+      "Toxic"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "CitrusEnzyme Cleaner",
+    "brand": "BioScrub",
+    "category": "Cleaning",
+    "subcategory": "Surface Cleaner",
+    "description": "Enzyme-based cleaner using citrus peels.",
+    "eco_score": 8.8,
+    "eco_signals": [
+      "Non-toxic",
+      "Biodegradable"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Vinegar Concentrate",
+    "brand": "OldSchool",
+    "category": "Cleaning",
+    "subcategory": "Surface Cleaner",
+    "description": "Concentrated cleaning vinegar in glass bottle.",
+    "eco_score": 9.2,
+    "eco_signals": [
+      "Glass bottle",
+      "Non-toxic",
+      "Refillable"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Plastic Grip Toothbrush",
+    "brand": "DentX",
+    "category": "Personal Care",
+    "subcategory": "Toothbrush",
+    "description": "Standard plastic toothbrush with nylon bristles.",
+    "eco_score": 1.5,
+    "eco_signals": [
+      "Non-recyclable plastic"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Electric Brush Head Refill",
+    "brand": "TechDent",
+    "category": "Personal Care",
+    "subcategory": "Toothbrush",
+    "description": "Replacement heads for electric toothbrush.",
+    "eco_score": 2.0,
+    "eco_signals": [
+      "Mixed materials",
+      "Electronic waste"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Bamboo Toothbrush",
+    "brand": "PandaSmile",
+    "category": "Personal Care",
+    "subcategory": "Toothbrush",
+    "description": "Biodegradable bamboo handle with charcoal bristles.",
+    "eco_score": 9.5,
+    "eco_signals": [
+      "Biodegradable",
+      "Plastic-free handle"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Recycled Plastic Toothbrush",
+    "brand": "Preserve",
+    "category": "Personal Care",
+    "subcategory": "Toothbrush",
+    "description": "Handle made from 100% recycled yogurt cups.",
+    "eco_score": 7.5,
+    "eco_signals": [
+      "Recycled materials",
+      "Circular economy"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Miswak Stick",
+    "brand": "Tradition",
+    "category": "Personal Care",
+    "subcategory": "Toothbrush",
+    "description": "Natural teeth cleaning twig.",
+    "eco_score": 10.0,
+    "eco_signals": [
+      "100% Natural",
+      "Zero processing"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "SilkySmooth Shampoo",
+    "brand": "SalonCare",
+    "category": "Personal Care",
+    "subcategory": "Shampoo",
+    "description": "Daily shampoo for shiny hair in plastic bottle.",
+    "eco_score": 3.5,
+    "eco_signals": [
+      "Sulfates",
+      "Plastic packaging"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "AntiDandruff Clinical",
+    "brand": "MediScalp",
+    "category": "Personal Care",
+    "subcategory": "Shampoo",
+    "description": "Strong chemical shampoo for flakes.",
+    "eco_score": 2.8,
+    "eco_signals": [
+      "Chemical additives",
+      "Medicinal"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Shampoo Bar Argan",
+    "brand": "Ethique",
+    "category": "Personal Care",
+    "subcategory": "Shampoo",
+    "description": "Solid shampoo bar with argan oil. No plastic.",
+    "eco_score": 9.7,
+    "eco_signals": [
+      "Waterless",
+      "Plastic-free",
+      "Concentrated"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Refillable Aluminum Shampoo",
+    "brand": "PlaineProducts",
+    "category": "Personal Care",
+    "subcategory": "Shampoo",
+    "description": "Salon quality shampoo in returnable aluminum bottle.",
+    "eco_score": 9.0,
+    "eco_signals": [
+      "Circular model",
+      "Refillable",
+      "Zero waste"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "OceanFresh Gel",
+    "brand": "AquaScrub",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Blue gel body wash with microbeads.",
+    "eco_score": 1.2,
+    "eco_signals": [
+      "Microplastics",
+      "Synthetic"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "CreamyMoisture Wash",
+    "brand": "SoftSkin",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Moisturizing body wash in bulky plastic pump.",
+    "eco_score": 3.0,
+    "eco_signals": [
+      "Excess packaging",
+      "Palm oil derivative"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "CreamyMoisture Wash (Eucalyptus)",
+    "brand": "SoftSkin",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Moisturizing body wash in bulky plastic pump. Now in Eucalyptus scent.",
+    "eco_score": 3.0,
+    "eco_signals": [
+      "Excess packaging",
+      "Palm oil derivative"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Castile Soap Bar",
+    "brand": "DrPure",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Pure olive oil soap bar in paper wrap.",
+    "eco_score": 9.8,
+    "eco_signals": [
+      "Biodegradable",
+      "Minimal packaging",
+      "Natural"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Castile Soap Bar (Fresh Rain)",
+    "brand": "DrPure",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Pure olive oil soap bar in paper wrap. Now in Fresh Rain scent.",
+    "eco_score": 9.8,
+    "eco_signals": [
+      "Biodegradable",
+      "Minimal packaging",
+      "Natural"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Castile Soap Bar (Eucalyptus)",
+    "brand": "DrPure",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Pure olive oil soap bar in paper wrap. Now in Eucalyptus scent.",
+    "eco_score": 9.8,
+    "eco_signals": [
+      "Biodegradable",
+      "Minimal packaging",
+      "Natural"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Powder-to-Gel Body Wash",
+    "brand": "Blueland",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Powder concentrate you mix with water at home.",
+    "eco_score": 9.4,
+    "eco_signals": [
+      "Reduced shipping weight",
+      "Refillable"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Powder-to-Gel Body Wash (Citrus)",
+    "brand": "Blueland",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Powder concentrate you mix with water at home. Now in Citrus scent.",
+    "eco_score": 9.4,
+    "eco_signals": [
+      "Reduced shipping weight",
+      "Refillable"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Powder-to-Gel Body Wash (Lavender)",
+    "brand": "Blueland",
+    "category": "Personal Care",
+    "subcategory": "Body Wash",
+    "description": "Powder concentrate you mix with water at home. Now in Lavender scent.",
+    "eco_score": 9.4,
+    "eco_signals": [
+      "Reduced shipping weight",
+      "Refillable"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "SportSpray Aerosol",
+    "brand": "ActiveDry",
+    "category": "Personal Care",
+    "subcategory": "Deodorant",
+    "description": "Aerosol antiperspirant spray.",
+    "eco_score": 1.8,
+    "eco_signals": [
+      "VOCs",
+      "Aerosol"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Gel Stick Plastic",
+    "brand": "FreshGuard",
+    "category": "Personal Care",
+    "subcategory": "Deodorant",
+    "description": "Clear gel deodorant in plastic twist container.",
+    "eco_score": 3.2,
+    "eco_signals": [
+      "Plastic waste"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Paper Tube Deodorant",
+    "brand": "NativeEarth",
+    "category": "Personal Care",
+    "subcategory": "Deodorant",
+    "description": "Natural deodorant in compostable push-up tube.",
+    "eco_score": 9.3,
+    "eco_signals": [
+      "Plastic-free",
+      "Compostable",
+      "Aluminum-free"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Refillable Steel Deodorant",
+    "brand": "Wild",
+    "category": "Personal Care",
+    "subcategory": "Deodorant",
+    "description": "Stainless steel case with bamboo refills.",
+    "eco_score": 8.9,
+    "eco_signals": [
+      "Refillable",
+      "Durable"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "FastFashion Cotton Tee",
+    "brand": "TrendFast",
+    "category": "Apparel",
+    "subcategory": "T-Shirt",
+    "description": "Standard cotton t-shirt, mass produced.",
+    "eco_score": 4.0,
+    "eco_signals": [
+      "Water intensive",
+      "Conventional cotton"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "PolyBlend V-Neck",
+    "brand": "DailyWear",
+    "category": "Apparel",
+    "subcategory": "T-Shirt",
+    "description": "Cotton-polyester blend t-shirt.",
+    "eco_score": 3.5,
+    "eco_signals": [
+      "Microplastic shedding",
+      "Hard to recycle"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Organic Cotton Classic",
+    "brand": "OrganicBasics",
+    "category": "Apparel",
+    "subcategory": "T-Shirt",
+    "description": "GOTS certified organic cotton t-shirt.",
+    "eco_score": 9.1,
+    "eco_signals": [
+      "Organic",
+      "Fair trade",
+      "Water saving"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Hemp Blend Tee",
+    "brand": "HempWear",
+    "category": "Apparel",
+    "subcategory": "T-Shirt",
+    "description": "Durable t-shirt made from hemp and organic cotton.",
+    "eco_score": 9.4,
+    "eco_signals": [
+      "Durable",
+      "Sustainable crop",
+      "Antibacterial"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Recycled Cotton Tee",
+    "brand": "ReThread",
+    "category": "Apparel",
+    "subcategory": "T-Shirt",
+    "description": "Made from post-consumer recycled cotton waste.",
+    "eco_score": 9.6,
+    "eco_signals": [
+      "Circular fashion",
+      "Waste reduction"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Classic Blue Jeans",
+    "brand": "DenimCo",
+    "category": "Apparel",
+    "subcategory": "Jeans",
+    "description": "Standard denim jeans, acid washed.",
+    "eco_score": 3.8,
+    "eco_signals": [
+      "Chemical dyes",
+      "Water intensive"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Stretch Skinny Jeans",
+    "brand": "FlexFit",
+    "category": "Apparel",
+    "subcategory": "Jeans",
+    "description": "Denim with high elastane content.",
+    "eco_score": 3.2,
+    "eco_signals": [
+      "Mixed fibers",
+      "Microplastics"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Raw Denim Organic",
+    "brand": "Nudie",
+    "category": "Apparel",
+    "subcategory": "Jeans",
+    "description": "Unwashed organic cotton denim.",
+    "eco_score": 8.8,
+    "eco_signals": [
+      "Organic",
+      "Durable",
+      "Repairable"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Upcycled Patchwork Jeans",
+    "brand": "ReDone",
+    "category": "Apparel",
+    "subcategory": "Jeans",
+    "description": "Jeans made from discarded denim scraps.",
+    "eco_score": 9.5,
+    "eco_signals": [
+      "Upcycled",
+      "Unique"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Value Pack Socks",
+    "brand": "SportBasics",
+    "category": "Apparel",
+    "subcategory": "Socks",
+    "description": "Synthetic blend athletic socks.",
+    "eco_score": 2.5,
+    "eco_signals": [
+      "Synthetic",
+      "Short lifespan"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Bamboo Viscose Socks",
+    "brand": "ComfortStep",
+    "category": "Apparel",
+    "subcategory": "Socks",
+    "description": "Soft socks made from bamboo rayon.",
+    "eco_score": 6.5,
+    "eco_signals": [
+      "Chemical processing",
+      "Renewable source"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Merino Wool Hiker",
+    "brand": "SmartWool",
+    "category": "Apparel",
+    "subcategory": "Socks",
+    "description": "Ethically sourced merino wool socks.",
+    "eco_score": 8.5,
+    "eco_signals": [
+      "Natural fiber",
+      "Durable",
+      "Biodegradable"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Disposable Water Bottle (24pk)",
+    "brand": "PureSprings",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Single-use plastic water bottles.",
+    "eco_score": 0.5,
+    "eco_signals": [
+      "Single-use",
+      "Plastic pollution"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Disposable Water Bottle (24pk) - Blue",
+    "brand": "PureSprings",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Single-use plastic water bottles. Color: Blue.",
+    "eco_score": 0.5,
+    "eco_signals": [
+      "Single-use",
+      "Plastic pollution"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Cheap Plastic Reusable",
+    "brand": "SportMate",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Hard plastic reusable bottle, may contain BPA.",
+    "eco_score": 4.5,
+    "eco_signals": [
+      "Plastic",
+      "Potential leaching"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Stainless Steel Insulated",
+    "brand": "HydroFlask",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Double-wall vacuum insulated steel bottle.",
+    "eco_score": 8.8,
+    "eco_signals": [
+      "Durable",
+      "Recyclable metal",
+      "Plastic-free"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Glass & Silicone Bottle",
+    "brand": "Bkr",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Borosilicate glass bottle with silicone sleeve.",
+    "eco_score": 8.2,
+    "eco_signals": [
+      "Inert material",
+      "Clean taste"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Glass & Silicone Bottle - White",
+    "brand": "Bkr",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Borosilicate glass bottle with silicone sleeve. Color: White.",
+    "eco_score": 8.2,
+    "eco_signals": [
+      "Inert material",
+      "Clean taste"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Glass & Silicone Bottle - White",
+    "brand": "Bkr",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Borosilicate glass bottle with silicone sleeve. Color: White.",
+    "eco_score": 8.2,
+    "eco_signals": [
+      "Inert material",
+      "Clean taste"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Self-Cleaning UV Bottle",
+    "brand": "Larq",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Bottle with UV-C cap to purify water.",
+    "eco_score": 7.5,
+    "eco_signals": [
+      "Electronic waste",
+      "Long lasting"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Self-Cleaning UV Bottle - White",
+    "brand": "Larq",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Bottle with UV-C cap to purify water. Color: White.",
+    "eco_score": 7.5,
+    "eco_signals": [
+      "Electronic waste",
+      "Long lasting"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Self-Cleaning UV Bottle - Black",
+    "brand": "Larq",
+    "category": "Kitchen",
+    "subcategory": "Water Bottle",
+    "description": "Bottle with UV-C cap to purify water. Color: Black.",
+    "eco_score": 7.5,
+    "eco_signals": [
+      "Electronic waste",
+      "Long lasting"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Plastic Ziploc Bags",
+    "brand": "ZipSeal",
+    "category": "Kitchen",
+    "subcategory": "Food Storage",
+    "description": "Disposable plastic sandwich bags.",
+    "eco_score": 1.0,
+    "eco_signals": [
+      "Single-use",
+      "Landfill waste"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Plastic Tupperware Set",
+    "brand": "StoreIt",
+    "category": "Kitchen",
+    "subcategory": "Food Storage",
+    "description": "Polypropylene food containers.",
+    "eco_score": 5.0,
+    "eco_signals": [
+      "Durable plastic",
+      "Stains easily"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Beeswax Wraps",
+    "brand": "BeeCover",
+    "category": "Kitchen",
+    "subcategory": "Food Storage",
+    "description": "Cotton cloth infused with beeswax. Plastic wrap alternative.",
+    "eco_score": 9.4,
+    "eco_signals": [
+      "Compostable",
+      "Reusable",
+      "Natural"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Glass Snap Containers",
+    "brand": "GlassLock",
+    "category": "Kitchen",
+    "subcategory": "Food Storage",
+    "description": "Tempered glass containers with bamboo lids.",
+    "eco_score": 9.0,
+    "eco_signals": [
+      "Plastic-free",
+      "Durable",
+      "Oven safe"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Silicone Stasher Bag",
+    "brand": "Stasher",
+    "category": "Kitchen",
+    "subcategory": "Food Storage",
+    "description": "Platinum silicone reusable storage bag.",
+    "eco_score": 8.5,
+    "eco_signals": [
+      "Reusable",
+      "Heat resistant"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Plastic Cutlery Pack",
+    "brand": "PartyTime",
+    "category": "Kitchen",
+    "subcategory": "Utensils",
+    "description": "Disposable plastic forks and spoons.",
+    "eco_score": 0.8,
+    "eco_signals": [
+      "Single-use",
+      "Fragile"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Bamboo Travel Set",
+    "brand": "ToGoWare",
+    "category": "Kitchen",
+    "subcategory": "Utensils",
+    "description": "Reusable bamboo cutlery in a travel pouch.",
+    "eco_score": 9.2,
+    "eco_signals": [
+      "Sustainable",
+      "Lightweight"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Edible Spoons",
+    "brand": "Bakeys",
+    "category": "Kitchen",
+    "subcategory": "Utensils",
+    "description": "Cutlery made from baked grains.",
+    "eco_score": 9.6,
+    "eco_signals": [
+      "Zero waste",
+      "Edible"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Silicone Gel Case",
+    "brand": "PhoneGuard",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Cheap flexible phone case.",
+    "eco_score": 2.5,
+    "eco_signals": [
+      "Non-recyclable"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Silicone Gel Case - Blue",
+    "brand": "PhoneGuard",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Cheap flexible phone case. Color: Blue.",
+    "eco_score": 2.5,
+    "eco_signals": [
+      "Non-recyclable"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Hard Plastic Shell",
+    "brand": "SnapOn",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Rigid polycarbonate case.",
+    "eco_score": 2.0,
+    "eco_signals": [
+      "Petroleum based"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Pela Compostable Case",
+    "brand": "Pela",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Phone case made from flax straw bioplastic.",
+    "eco_score": 9.5,
+    "eco_signals": [
+      "Compostable",
+      "Plant-based",
+      "Protective"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Pela Compostable Case - Natural",
+    "brand": "Pela",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Phone case made from flax straw bioplastic. Color: Natural.",
+    "eco_score": 9.5,
+    "eco_signals": [
+      "Compostable",
+      "Plant-based",
+      "Protective"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Pela Compostable Case - White",
+    "brand": "Pela",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Phone case made from flax straw bioplastic. Color: White.",
+    "eco_score": 9.5,
+    "eco_signals": [
+      "Compostable",
+      "Plant-based",
+      "Protective"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Recycled Ocean Plastic Case",
+    "brand": "OceanWorks",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Case made from abandoned fishing nets.",
+    "eco_score": 8.8,
+    "eco_signals": [
+      "Recycled",
+      "Ocean cleanup"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Recycled Ocean Plastic Case - White",
+    "brand": "OceanWorks",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Case made from abandoned fishing nets. Color: White.",
+    "eco_score": 8.8,
+    "eco_signals": [
+      "Recycled",
+      "Ocean cleanup"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Recycled Ocean Plastic Case - White",
+    "brand": "OceanWorks",
+    "category": "Electronics",
+    "subcategory": "Phone Case",
+    "description": "Case made from abandoned fishing nets. Color: White.",
+    "eco_score": 8.8,
+    "eco_signals": [
+      "Recycled",
+      "Ocean cleanup"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Alkaline AA Pack",
+    "brand": "PowerMax",
+    "category": "Electronics",
+    "subcategory": "Batteries",
+    "description": "Single-use alkaline batteries.",
+    "eco_score": 1.5,
+    "eco_signals": [
+      "Hazardous waste",
+      "Single-use"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Rechargeable NiMH",
+    "brand": "Eneloop",
+    "category": "Electronics",
+    "subcategory": "Batteries",
+    "description": "Pre-charged rechargeable batteries.",
+    "eco_score": 8.5,
+    "eco_signals": [
+      "Reusable 1000x",
+      "Reduces waste"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "USB Rechargeable Batteries",
+    "brand": "PaleBlue",
+    "category": "Electronics",
+    "subcategory": "Batteries",
+    "description": "Batteries with built-in USB port for charging.",
+    "eco_score": 8.0,
+    "eco_signals": [
+      "Convenient",
+      "Lithium"
+    ]
+  }
+]

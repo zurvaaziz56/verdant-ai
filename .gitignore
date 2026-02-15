@@ -1,0 +1,22 @@
+# OS / Editors
+.DS_Store
+.vscode/
+
+# Node
+node_modules/
+.next/
+dist/
+out/
+debug.log
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+venv/
+.venv/
+backend/debug_*.log
+
+# Environment
+.env
+.env.local

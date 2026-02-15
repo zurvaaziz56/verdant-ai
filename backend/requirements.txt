@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sentence-transformers
+numpy
+python-multipart
+requests
+./actiancortex-0.1.0b1-py3-none-any.whl
